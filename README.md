@@ -11,7 +11,6 @@ Também sou especialista em impressão 3D e fabricação digital, desenvolvendo 
 
 Este GitHub reúne projetos que refletem minha jornada profissional e acadêmica, explorando áreas como desenvolvimento de software, ciência de dados, automação, inteligência artificial e manufatura digital.
 
-Explore os projetos abaixo e, se gostar de algo, sua estrela ⭐ será um grande incentivo!
 <br>
 
 <!-- <h1 align="center">Estatísticas do GitHub</h1>
