@@ -1,12 +1,15 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:00FF00,50:000000,100:9400D3&reversal=false"/>
 <h1 align="center">Bem-vindo(a) ao meu perfil! 🚀</h1>
 
-Olá, sou o Marco! Sou Desenvolvedor Front-End e estudante de Engenharia da Computação no Centro Universitário UNA - Campus Betim. Atualmente, estou estagiando na Denso do Brasil, atuando em novos projetos e participando da gestão do produto.
+Sou apaixonado por tecnologia, automação e pelo desenvolvimento de soluções que geram impacto real.
 
-Além do desenvolvimento, venho expandindo minha atuação para a área de análise de dados e indicadores (KPIs), trabalhando com ferramentas como Excel, Power BI e automações para apoiar a tomada de decisão no ambiente industrial.
+Minha experiência combina desenvolvimento de software, análise de dados e otimização de processos industriais. Atuo na criação de aplicações, automações, dashboards e ferramentas de apoio à tomada de decisão.
 
-Sou um desenvolvedor entusiasta, sempre buscando transformar ideias em código e dados em informação estratégica. Meus repositórios refletem essa jornada, onde aplico e aprimoro conhecimentos tanto em desenvolvimento quanto em análise e automação.
+Além do desenvolvimento de software, tenho grande interesse em Data Science e Inteligência Artificial. Atualmente, essa é minha principal área de estudo na pós-graduação, com foco em aplicações para o mercado financeiro.
 
-Também sou maker e empreendedor no mercado de impressão 3D, desenvolvendo soluções personalizadas e produtos sob demanda, unindo tecnologia, criatividade e visão de negócio.
+Também sou especialista em impressão 3D e fabricação digital, desenvolvendo projetos personalizados, protótipos e soluções sob demanda que unem engenharia, criatividade e inovação.
+
+Este GitHub reúne projetos que refletem minha jornada profissional e acadêmica, explorando áreas como desenvolvimento de software, ciência de dados, automação, inteligência artificial e manufatura digital.
 
 Explore os projetos abaixo e, se gostar de algo, sua estrela ⭐ será um grande incentivo!
 <br>
@@ -24,47 +27,26 @@ Explore os projetos abaixo e, se gostar de algo, sua estrela ⭐ será um grande
 <br>
 
 <div align="center">
- <h1>Linguagens e Tecnologias</h1>
- <img align="center" alt="HTML" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
- <img align="center" alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
- <img align="center" alt="Js" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
- <img align="center" alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
- <img align="center" alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+ <h1>Áreas de Atuação</h1>
+ <table>
+    <tr>
+      <td>💻 Software Development</td>
+      <td>📊 Data Science & Analytics</td>
+    </tr>
+    <tr>
+      <td>🤖 Artificial Intelligence</td>
+      <td>🏭 Industrial Automation</td>
+    </tr>
+    <tr>
+      <td>📈 Quantitative Finance</td>
+      <td>🖨️ 3D Printing & Digital Manufacturing</td>
+    </tr>
+  </table>
 </div>
 
 <br>
 
-<div align="center">
- <img align="center" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
- <img align="center" alt="Vue.Js" src="https://img.shields.io/badge/Vue%20js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D">
- <img align="center" alt="Next.Js" src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
- <img align="center" alt="Node.Js" src="https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
- <img align="center" alt="Tailwind-CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
-</div>
-
-<br>
-
-<div align="center">
- <img align="center" alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">
- <img align="center" alt="NestJS" src="https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white">
- <img align="center" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
- <img align="center" alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
- <img align="center" alt=".NET" src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white">
- <img align="center" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-</div>
-
-<br>
-
-<div align="center">
- <img align="center" alt="VBA" src="https://img.shields.io/badge/VBA-1D6F42?style=for-the-badge&logo=microsoft-excel&logoColor=white">
- <img align="center" alt="Macro" src="https://img.shields.io/badge/Macro-FFB000?style=for-the-badge&logo=microsoft-excel&logoColor=black">
- <img align="center" alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
- <img align="center" alt="Power Query" src="https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge">
-</div>
-
-<br>
-
-<div align="center">
+<!--<div align="center">
   <h1>Projetos em Destaque</h1>
 
   <table align="center"  height="1050px">
@@ -142,15 +124,12 @@ Explore os projetos abaixo e, se gostar de algo, sua estrela ⭐ será um grande
     </tr>
   </table>
 </div>
+-->
 
- 
 <div align="center">
- <h1>Vamos nos conectar? ⚡</h1>
- <p>
-   Gosto de colaborar em projetos inovadores e estou sempre aberto a novas ideias e parcerias.
-   <br>
-   Se você tem um projeto em mente, busca um colaborador ou simplesmente quer trocar conhecimentos sobre o ecossistema de desenvolvimento, me chame!
- </p>
- <a href="mailto:mtsf.salvador@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- <a href="https://www.linkedin.com/in/marcotsf/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+ <h1>Contato</h1>
+ <a href="mailto:mtsf.salvador@gmail.com"><img src="https://img.shields.io/badge/Email-Entre%20em%20contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
+ <a href="https://www.linkedin.com/in/marcotsf/"><img src="https://img.shields.io/badge/LinkedIn-Marco%20Salvador-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:00FF00,50:000000,100:9400D3&reversal=false&section=footer"/>
